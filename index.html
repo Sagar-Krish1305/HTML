@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Info</title>
+
+    <!-- to get the inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Personal Info</h1>
+      <p class="subtitle">Update your personal details here</p>
+
+      <form class="form" name="main-form">
+        <div class="field">
+          <label>Name</label>
+          <input type="text" placeholder="Your name" />
+        </div>
+
+        <div class="field">
+          <label>Email Address</label>
+          <input type="email" placeholder="Your email address" />
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>Age</label>
+            <input type="number" placeholder="Your age" />
+          </div>
+
+          <div class="field">
+            <label>Phone no.</label>
+            <input type="tel" placeholder="Your phone no." />
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Country</label>
+          <select>
+            <option value="">Your country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Gender</label>
+          <div class="gender">
+            <label class="pill">
+              <input type="radio" name="gender" value="Male" />
+              Male
+            </label>
+            <label class="pill">
+              <input type="radio" name="gender" value="Female" />
+              Female
+            </label>
+            <label class="pill">
+              <input type="radio" name="gender" value="Others" />
+              Other
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Tech Stack</label>
+
+          <div class="multiselect">
+            <label>
+              <input type="checkbox" name="techstack[]" value="HTML" />
+              HTML
+            </label>
+            <label>
+              <input type="checkbox" name="techstack[]" value="CSS" />
+              CSS
+            </label>
+            <label>
+              <input type="checkbox" name="techstack[]" value="JavaScript" />
+              JavaScript
+            </label>
+            <label>
+              <input type="checkbox" name="techstack[]" value="React" />
+              React
+            </label>
+            <label>
+              <input type="checkbox" name="techstack[]" value="Node" />
+              Node
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Address</label>
+          <textarea placeholder="Your address"></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="reset" class="btn-outline">Reset</button>
+          <button type="submit" class="btn-primary">Submit</button>
+        </div>
+      </form>
+    </div>
+    <table id="output_table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Age</th>
+          <th>Phone</th>
+          <th>Country</th>
+          <th>Gender</th>
+          <th>Tech Stack</th>
+          <th>Address</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>

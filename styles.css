@@ -1,0 +1,218 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  margin: 0;
+  padding: 40px 16px;
+  color: #111;
+}
+
+.container {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 32px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9ca3af;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #111;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.gender {
+  display: flex;
+  gap: 12px;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pill input {
+  accent-color: black;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* Multiselect Style */
+.multiselect {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.multiselect label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.multiselect input {
+  accent-color: black;
+}
+
+/* Button Style */
+
+button {
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: white;
+  border: 1px solid #e5e7eb;
+  color: #111;
+}
+
+.btn-primary {
+  background: black;
+  color: white;
+  border: none;
+}
+
+@media (max-width: 480px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Styles for table */
+
+#output_table {
+  width: 100%;
+  max-width: 900px;
+  margin: 48px auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+/* Header */
+#output_table thead th {
+  text-align: left;
+  font-weight: 600;
+  padding: 14px 16px;
+  background: #f9fafb;
+  color: #111;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Body cells */
+#output_table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #374151;
+  vertical-align: top;
+}
+
+/* Zebra rows */
+#output_table tbody tr:nth-child(even) {
+  background-color: #fcfcfd;
+}
+
+/* Hover effect */
+#output_table tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+/* Rounded corners */
+#output_table thead th:first-child {
+  border-top-left-radius: 12px;
+}
+#output_table thead th:last-child {
+  border-top-right-radius: 12px;
+}
+
+/* Empty state spacing */
+#output_table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #output_table {
+    font-size: 13px;
+  }
+
+  #output_table tbody td,
+  #output_table thead th {
+    padding: 10px 12px;
+  }
+}
